@@ -193,9 +193,7 @@ export function AppShell({ children }: { children: ReactNode }) {
         <footer className="border-t border-slate-200/80 bg-white px-4 py-3.5 text-xs text-slate-500 sm:px-8">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <span>Prowider — Automated Lead Generation &amp; Distribution</span>
-            <span className="font-mono text-[11px] text-slate-400">
-              next.js · express · prisma · postgresql
-            </span>
+          
           </div>
         </footer>
       </div>
