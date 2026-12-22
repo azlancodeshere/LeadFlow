@@ -79,13 +79,7 @@ function validate(form: FormState): Errors {
   return errors;
 }
 
-const STEPS = [
-  "Validate input and normalize the 10-digit mobile number",
-  "Reject duplicate (mobile, service) at database level",
-  "Lock eligible providers in sorted order and rotate fairly",
-  "Persist 3 assignments inside one atomic transaction",
-  "Send email notifications and push live SSE updates",
-];
+
 
 export default function RequestServicePage() {
   const [form, setForm] = useState<FormState>(INITIAL);
@@ -425,22 +419,7 @@ export default function RequestServicePage() {
               </div>
             )}
           </Panel>
-
-          <Panel
-            title="Processing Pipeline"
-            description="Executed atomically inside PostgreSQL"
-          >
-            <ol className="space-y-3">
-              {STEPS.map((text, i) => (
-                <li key={text} className="flex items-start gap-3 text-xs text-slate-600">
-                  <span className="flex h-5 w-6 shrink-0 items-center justify-center rounded bg-slate-900 font-mono text-[10px] font-bold text-white">
-                    {i + 1}
-                  </span>
-                  <span className="pt-0.5 leading-relaxed">{text}</span>
-                </li>
-              ))}
-            </ol>
-          </Panel>
+          
         </div>
       </div>
     </div>
