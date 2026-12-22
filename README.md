@@ -69,10 +69,8 @@ Prowider is a lead-generation platform that accepts customer enquiries and distr
 
 ## Live demo
 
-- **Deployment URL:** _pending_
-- **API URL:** _pending_
-
-_(Placeholders — real URLs will be filled in after deployment.)_
+- **Demo (frontend):** https://prowider-frontend.vercel.app
+- **API (backend):** https://prowider-api.vercel.app
 
 ## Local setup
 
