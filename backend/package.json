@@ -5,8 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "tsx watch src/server.ts",
-    "build": "tsc -p tsconfig.json",
-    "start": "node dist/server.js",
+    "build": "tsc --noEmit && esbuild src/serverless.ts --bundle --platform=node --format=esm --target=node22 --packages=external --outfile=dist/serverless.js",
+    "start": "tsx src/server.ts",
     "postinstall": "prisma generate",
     "db:generate": "prisma generate",
     "db:migrate": "prisma migrate deploy",
@@ -26,6 +26,7 @@
     "@types/cors": "^2.8.19",
     "@types/express": "^5.0.6",
     "@types/node": "^22.10.5",
+    "esbuild": "^0.28.2",
     "prisma": "^7.10.1",
     "tsx": "^4.20.3",
     "typescript": "^5.9.3"
